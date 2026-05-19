@@ -1,0 +1,26 @@
+[
+  {
+    "id_ticket": "CLOUD-101",
+    "nom_projet": "Automatisation Certificats SSL",
+    "statut": "En cours",
+    "avancement": "75%",
+    "faits_marquants": "Mise en place de Cert-Manager sur le cluster K8S de production et renouvellement automatique des domaines critiques.",
+    "points_bloquants": "Aucun"
+  },
+  {
+    "id_ticket": "SEC-202",
+    "nom_projet": "Inventaire GCP",
+    "statut": "Bloqué",
+    "avancement": "40%",
+    "faits_marquants": "Script d'inventaire développé et testé sur l'environnement de staging.",
+    "points_bloquants": "Problème de permissions IAM sur certains projets hérités nécessitant une intervention de l'équipe Sécurité Centrale."
+  },
+  {
+    "id_ticket": "FIN-303",
+    "nom_projet": "Dashboard FinOps",
+    "statut": "À faire",
+    "avancement": "10%",
+    "faits_marquants": "Définition des KPIs principaux avec les équipes métier.",
+    "points_bloquants": "Attente de validation du budget pour l'outil de visualisation tiers."
+  }
+]
